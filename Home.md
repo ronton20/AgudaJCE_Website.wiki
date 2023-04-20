@@ -1,4 +1,4 @@
-# Welcome to the AgudaJCE_Website wiki!
+# Welcome to the Azrielli College Student Association Website!
 
 ## Created by:
 - Ron Ariel
