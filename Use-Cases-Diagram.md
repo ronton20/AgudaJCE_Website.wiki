@@ -1,2 +1,3 @@
 # Use case diagram for the AgudaJCE website project
-[Use-Cases-V2.pdf](https://github.com/ronton20/AgudaJCE_Website/files/11286887/Use-Cases-V2.pdf)
+
+![Use-cases-V2](https://user-images.githubusercontent.com/89269663/233387429-c7a6e323-5a16-4508-a296-2eff7fdf97b9.png)
