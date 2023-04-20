@@ -103,11 +103,11 @@
 
 <br><br>
 
-## Viewing events
+## View events
 <table>
     <tr>
       <th>Name</th>
-      <td>Viewing events</td>
+      <td>View events</td>
     </tr>
     <tr>
       <th>Brief Description</th>
