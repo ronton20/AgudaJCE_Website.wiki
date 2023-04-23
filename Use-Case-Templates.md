@@ -93,9 +93,7 @@
           -The system will prompt the actor to enter a title.<br>
         3a. The actor does not enter a description of the issue.<br>
           -The system will prompt the actor to enter a description.<br>
-        4a. The actor does not attach any files to the ticket.<br> 
-          -The system will allow the actor to submit the ticket without any files.<br>
-        4b. The actor uploads 2 or more identical files.<br> 
+        4a. The actor uploads 2 or more identical files.<br> 
           -The system will notify him and accept only one.
       </td>
     </tr>
