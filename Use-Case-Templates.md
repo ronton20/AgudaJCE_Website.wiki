@@ -22,10 +22,11 @@
         1. The actor selects the "Book Meeting Room" option from the website's main menu.<br>
         2. The actor enters IDs of 2 additional members.<br>
         3. The system verifies the IDs of additional members.<br>
-        4. The actor selects the desired meeting room from a list of available meeting rooms.<br>
-        5. The actor selects the date and time from a calendar that shows only the available dates and times<br>
-        6. The actor submits the booking requests<br>
-        7. The actor receives confirmation on the website and via email.<br>
+        4. The system verifies that any of the members did not exceed the maximum booking for the selected week.<br>
+        5. The actor selects the desired meeting room from a list of available meeting rooms.<br>
+        6. The actor selects the date and time from a calendar that shows only the available dates and times<br>
+        7. The actor submits the booking requests<br>
+        8. The actor receives confirmation on the website and via email.<br>
       </td>
     </tr>
     <tr>
@@ -35,11 +36,11 @@
     <tr>
       <th>Exception Flow</th>
       <td>
-        2a. At least one of the members exceeded the maximum limit per week.<br>
-        - The system informs the actor and doesn't allow to proceed until valid ID is given.<br>
         3a. At least one of the IDs entered is invalid or not a member of the association.<br>
         - The system informs the actor and doesn't allow to proceed until valid ID is given.<br>
-        5a. If there is an error in the booking process, such as a server or network failure, the actor is prompted to retry or contact support.
+        4a. At least one of the members exceeded the maximum limit per week.<br>
+        - The system informs the actor and doesn't allow to proceed until valid ID is given.<br>        
+        7a. If there is an error in the booking process, such as a server or network failure, the actor is prompted to retry or contact support.
       </td>
     </tr>
     <tr>
