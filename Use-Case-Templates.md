@@ -21,10 +21,11 @@
       <td>
         1. The actor selects the "Book Meeting Room" option from the website's main menu.<br>
         2. The actor enters IDs of 2 additional members.<br>
-        3. The actor selects the desired meeting room from a list of available meeting rooms.<br>
-        4. The actor selects the date and time from a calendar that shows only the available dates and times<br>
-        5. The actor submits the booking requests<br>
-        6. The actor receives confirmation on the website and via email.<br>
+        3. The system verifies the IDs of additional members.<br>
+        4. The actor selects the desired meeting room from a list of available meeting rooms.<br>
+        5. The actor selects the date and time from a calendar that shows only the available dates and times<br>
+        6. The actor submits the booking requests<br>
+        7. The actor receives confirmation on the website and via email.<br>
       </td>
     </tr>
     <tr>
@@ -36,7 +37,7 @@
       <td>
         2a. At least one of the members exceeded the maximum limit per week.<br>
         - The system informs the actor and doesn't allow to proceed until valid ID is given.<br>
-        2b. At least one of the IDs entered is invalid or not a member of the association.<br>
+        3a. At least one of the IDs entered is invalid or not a member of the association.<br>
         - The system informs the actor and doesn't allow to proceed until valid ID is given.<br>
         5a. If there is an error in the booking process, such as a server or network failure, the actor is prompted to retry or contact support.
       </td>
@@ -73,23 +74,29 @@
         1. The actor clicks on the "Contact Us" option from the menu.<br>
         2. The actor enters a title for the ticket.<br>
         3. The actor enters a description of the issue.<br>
-        4. The actor attaches any relevant files to the ticket.<br>
+        4. The actor attaches any relevant files to the ticket (not mandatory).<br>
         5. The actor clicks on the "Submit" button.<br>
         6. The actor receives a confirmation popup.<br>
+        7. The system's admin receives the ticket.
       </td>
     </tr>
     <tr>
       <th>Alternate Flow</th>
       <td>
-      - If the actor does not enter a title for the ticket, the system will prompt the actor to enter a title.<br>
-      - If the actor does not enter a description of the issue, the system will prompt the actor to enter a description.<br>
-      - If the actor does not attach any files to the ticket, the system will allow the actor to submit the ticket without any files.<br>
+         -
       </td>
     </tr>
     <tr>
       <th>Exception Flow</th>
       <td>
-        4a. If the actor uploads 2 or more identical files the system will notify him and accept only one.
+        2a. The actor does not enter a title for the ticket.<br>
+          -The system will prompt the actor to enter a title.<br>
+        3a. The actor does not enter a description of the issue.<br>
+          -The system will prompt the actor to enter a description.<br>
+        4a. The actor does not attach any files to the ticket.<br> 
+          -The system will allow the actor to submit the ticket without any files.<br>
+        4b. The actor uploads 2 or more identical files.<br> 
+          -The system will notify him and accept only one.
       </td>
     </tr>
     <tr>
