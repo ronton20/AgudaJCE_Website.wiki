@@ -3,4 +3,4 @@
 
 
 ## Database Design
-![db_diagram](https://user-images.githubusercontent.com/106996589/235364541-c413dbde-6b12-4754-ac5a-f56a72ffd93c.png)
+![db_diagram](https://user-images.githubusercontent.com/106996589/235364680-6f9b8215-cf56-4ab8-afdb-97e98e35fcb5.png)
