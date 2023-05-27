@@ -24,11 +24,11 @@
     </tr>
     <tr>
       <td>2</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Verify unauthorized user access</td>
+      <td>User is not logged in</td>
+      <td>1. Attempt to access features not available to unauthorized users</td>
+      <td>-</td>
+      <td>Unauthorized users should not be able to access restricted features.</td>
       <td></td>
       <td></td>
     </tr>
@@ -64,11 +64,11 @@
     </tr>
     <tr>
       <td>6</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Click on Event Banner</td>
+      <td>User is logged in or not logged in</td>
+      <td>1. Navigate to home page<br>2. Locate an event banner<br>3. Click on the event banner</td>
+      <td>-</td>
+      <td>User should be redirected to the event's page on the website.</td>
       <td></td>
       <td></td>
     </tr>
