@@ -7,4 +7,6 @@ Tasks for DOD
 5. Users manager page - add a few things.
 6. Get from the customer assets, pngs, imgs, videos etc... (We need to plan a meeting ASAP).
 7. Upload the site to storage and get a domain so all can view our site.
+8. Bug - after adding a user in the user manager panel, the hamburger button disappears.
+9. Add a remove functionality to a booked room ???
 
