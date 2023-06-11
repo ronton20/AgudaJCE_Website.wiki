@@ -6,4 +6,7 @@
 - Upload the site to storage and get a domain so all can view our site.
 - Bug - after adding a user in the user manager panel, the hamburger button disappears.
 - Add a remove functionality to a booked room ???
+- Add confirmation alert/popup/green thing to the following forms: 
+1. Add User (User added successfully, CSV file loaded successfully). 
+2. Contact us (Ticket sent successfully).
 
