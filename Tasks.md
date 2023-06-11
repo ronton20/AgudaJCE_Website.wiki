@@ -8,4 +8,5 @@ Tasks for DOD
 6. Fix the issue of room booking by parallel users.
 7. Get from the customer assets, pngs, imgs, videos etc... (We need to plan a meeting ASAP).
 8. Upload the site to storage and get a domain so all can view our site.
-9. Change tab's icon
+9. <s>Change tab's icon <s>
+
