@@ -1,5 +1,6 @@
 Tasks for DOD
 1. Forms validation - we should validate all the inputs in our site in every form.
+* Logging in with unfamiliar mail + password gives the following assert: "TypeError: Cannot read properties of undefined (reading 'data')"
 2. Room booking - confirmation via email - we should send a confirmation email after a successful booking.
 3. Room booking - Popups for errors - e.g. duplicate ID, bad ID, etc..
 4. Events popups - after clicking on an event, we should show a popup with event info.
