@@ -10,4 +10,6 @@
 1. Add User (User added successfully, CSV file loaded successfully). 
 2. Contact us (Ticket sent successfully).
 3. Book meeting room (Room booked successfully).
+- Send mail to the Aguda Manager mail after a student booked a room and after a student sent a ticket (office.jce@gmail.com)
+- Chang the name of חברי אגודה to צוות האגודה
 
