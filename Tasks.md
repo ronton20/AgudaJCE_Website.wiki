@@ -11,5 +11,7 @@
 2. Contact us (Ticket sent successfully).
 3. Book meeting room (Room booked successfully).
 - Send mail to the Aguda Manager mail after a student booked a room and after a student sent a ticket (office.jce@gmail.com)
-- Chang the name of חברי אגודה to צוות האגודה
+- Change the name of חברי אגודה to צוות האגודה
+- Change the icons of the socials to their original colors.
+- Change the font to Erel's font ראשי לראשי - כותרות, משני למישני.
 
