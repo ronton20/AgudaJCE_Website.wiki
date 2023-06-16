@@ -1,6 +1,16 @@
 ## Tasks for DOD
+- [x] Forms validation - we should validate all the inputs in our site in needed forms.
+- [x] Room booking - Popups for errors - e.g. duplicate ID, bad ID, etc..
 - [x] Events popups - after clicking on an event, we should show a popup with event info.
+- [x] Get from the customer assets, pngs, imgs, videos etc... (We need to plan a meeting ASAP).
 - [ ] Upload the site to storage and get a domain so all can view our site.
+- [x] Bug - after adding a user in the user manager panel, the hamburger button disappears.
+- [ ] ~~Add a remove functionality to a booked room ???~~ *(Idea scratched)*
+- Add confirmation alert/popup/green border to the following forms: 
+  - [x] Add User (User added successfully, CSV file loaded successfully). 
+  - [x] Contact us (Ticket sent successfully).
+  - [x] Book meeting room (Room booked successfully).
 - [ ] Send mail to the Aguda Manager mail after a student booked a room and after a student sent a ticket (office.jce@gmail.com)
+- [x] Change the name of חברי אגודה to צוות האגודה
+- [x] Change the icons of the socials to their original colors.
 - [ ] Change the font to Erel's font ראשי לראשי - כותרות, משני למישני.
-
