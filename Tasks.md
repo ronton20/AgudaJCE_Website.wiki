@@ -10,7 +10,7 @@
   - [x] Add User (User added successfully, CSV file loaded successfully). 
   - [x] Contact us (Ticket sent successfully).
   - [x] Book meeting room (Room booked successfully).
-- [ ] Send mail to the Aguda Manager mail after a student booked a room and after a student sent a ticket (office.jce@gmail.com)
+- [x] Send mail to the Aguda Manager mail after a student booked a room and after a student sent a ticket (office.jce@gmail.com)
 - [x] Change the name of חברי אגודה to צוות האגודה
 - [x] Change the icons of the socials to their original colors.
 - [ ] Change the font to Erel's font ראשי לראשי - כותרות, משני למישני.
